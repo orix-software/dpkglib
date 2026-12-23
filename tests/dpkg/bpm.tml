@@ -1,0 +1,43 @@
+[package]
+name = "dpkg"
+version = "2026.4"
+authors = [ "Jede",]
+license = "MIT OR Apache-2.0"
+edition = "2018"
+cpu = "6502"
+readme = ""
+repository = "https://github.com/orix-software/dpkglib"
+documentation = ""
+description = "Test of dpkglib : dpkg command"
+homepage = ""
+buildfolder = "build"
+packagetype = "tgz"
+codetype = "bin"
+templatecode = ""
+pathsrc = "src"
+oricutron_replace_autoboot_run = "True"
+asm_bin_tpl_version = ""
+asm_rom_tpl_version = ""
+orixsdk_version = "2023.3.0"
+default_github_action_version = "2025.4"
+default_generatedoc_version = "2026.4.8"
+orix_minimal_kernel_version = "2025.4"
+orix_run_pre_script = ""
+md2hlp = "no"
+mike_management = "False"
+lib = "False"
+rom_compatible = "False"
+enable_publish = "False"
+enable_build = "True"
+web_doc_command = ""
+docsfolder = "mkdocs/docs/"
+
+[dependencies]
+dpkglib = "2026.4"
+zx02lib = "2027.1"
+tarlib = "2027.1"
+pbarlib = "2026.6"
+
+[dynamiclibs]
+
+[srcfolders]

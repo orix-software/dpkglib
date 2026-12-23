@@ -1,0 +1,9 @@
+bpmtmp/
+build
+orixlibs
+dpkglib.lib
+dpkglib.tgz
+dpkglib.tar
+dpkglib.opk
+tests/data/
+tests/autoboot.saved
